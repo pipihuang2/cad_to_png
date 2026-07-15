@@ -42,4 +42,5 @@ Thumbs.db
 *.dxf
 *.msi
 *.exe
+!ODAFileConverter_QT6_vc16_amd64dll_27.1.msi
 diagnose_odafc.py
