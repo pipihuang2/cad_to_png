@@ -20,10 +20,11 @@ pip install -r requirements.txt
 ## 外部工具
 
 打开 `.dwg` 文件需要 **ODA File Converter**（免费，支持命令行）：
-
+ 
 - 下载地址：https://www.opendesign.com/guestfiles/oda_file_converter
 - 安装后程序会自动调用，无需额外配置。
 - 若安装在非默认路径，可在 `main.py` 中通过 `ezdxf.options` 指定路径。
+- 代码库里有ODAFileConverter_QT6_vc16_amd64dll_27.1.msi 这个文件也可以直接安装使用
 
 ## 运行
 
