@@ -40,4 +40,6 @@ Thumbs.db
 # Project specific
 *.png
 *.dxf
+*.msi
+*.exe
 diagnose_odafc.py
